@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Abshan K | The Film, Playable</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Ride through a neon city as Abshan K's 3D avatar: watch it as a film or play it. Game & Web3 developer, motion designer, co-founder of CyberMound.">
+  <meta name="theme-color" content="#060a14">
+  <meta property="og:title" content="Abshan K | The Film, Playable">
+  <meta property="og:description" content="Watch it as a film or play it: a neon city ride through Abshan K's portfolio.">
+  <meta property="og:image" content="https://abshan.in/og-image.jpg">
+  <link rel="icon" href="../head/logo-32x32.png">
+  <link rel="preload" href="../poppins-v19-latin-600.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="play.css">
+</head>
+<body>
+  <canvas id="world" aria-hidden="true"></canvas>
+  <div id="flash" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="top">
+    <a class="logo" href="../" aria-label="Back to the main portfolio"><span class="ring"></span>ABSHAN</a>
+    <nav id="nav" aria-label="Chapters"></nav>
+    <div class="right">
+      <span id="tc" class="tc">00:00 / 00:48</span>
+      <button id="mode-btn" type="button" class="pill"><span>🎮</span> Play it</button>
+      <button id="sound-btn" type="button" class="icon" aria-label="Sound on or off"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path class="w" d="M16 8c2 2 2 6 0 8M18.5 5.5c3.5 3.5 3.5 9.5 0 13" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg></button>
+      <button id="menu-btn" type="button" class="pill ghost" aria-haspopup="dialog">☰ Menu</button>
+    </div>
+  </header>
+
+  <div id="chapter-title" aria-live="polite"></div>
+  <aside id="panel" aria-live="polite"></aside>
+
+  <div class="play-hud" aria-hidden="true">
+    <div id="shard-hud"><i></i><b id="shards">0/0</b><span>shards</span></div>
+    <div class="spd"><b id="speed">0</b><span>km/h</span></div>
+    <div class="keys"><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> ride · <kbd>Shift</kbd> boost · <kbd>Space</kbd> jump</div>
+  </div>
+  <div class="touch" aria-hidden="true">
+    <button id="t-left" type="button">◀</button><button id="t-right" type="button">▶</button>
+    <button id="t-boost" type="button">BOOST</button><button id="t-jump" type="button">JUMP</button>
+  </div>
+
+  <footer class="bottom">
+    <button id="pause-btn" type="button" aria-label="Pause"><i></i><i></i></button>
+    <div class="bars"><div id="ticks"></div><div class="prog"><i id="progress"></i></div></div>
+  </footer>
+
+  <div id="menu" role="dialog" aria-label="Chapters menu">
+    <button id="menu-close" type="button" aria-label="Close menu">×</button>
+    <div class="menu-in">
+      <div class="m-name">ABSHAN<small>Game &amp; Web3 developer · Motion designer</small></div>
+      <ol id="menu-list"></ol>
+      <div class="m-foot"><a href="mailto:abshanabi77@gmail.com">abshanabi77@gmail.com</a><a href="../">Main portfolio ↩</a></div>
+    </div>
+  </div>
+
+  <div id="result" role="dialog" aria-label="Run complete">
+    <div class="r-card">
+      <em>RUN COMPLETE</em>
+      <h3>You reached the Signal Tower</h3>
+      <dl><div><dt>Time</dt><dd id="r-time">00:00</dd></div><div><dt>Shards</dt><dd id="r-shards">0</dd></div><div><dt>Score</dt><dd id="r-final">0</dd></div></dl>
+      <p id="r-best"></p>
+      <div class="r-btns"><button id="again" type="button" class="pill">Ride again</button><button id="watch-instead" type="button" class="pill ghost">Watch the film</button><a class="pill ghost" href="mailto:abshanabi77@gmail.com">Say hello</a></div>
+      <small>Each shard takes 0.5 s off your time.</small>
+    </div>
+  </div>
+
+  <div id="start">
+    <div class="s-in">
+      <div id="boot">A</div>
+      <div class="s-bar"><i id="bootbar"></i></div>
+      <p class="s-sub">Game &amp; Web3 developer · Motion designer · Co-founder of CyberMound</p>
+      <div class="s-btns">
+        <button id="go-watch" type="button" class="big"><span>▶</span> Watch the film</button>
+        <button id="go-play" type="button" class="big alt"><span>🎮</span> Play it</button>
+      </div>
+      <p class="s-hint">Watch: sit back, 6 chapters, about 50 seconds. Play: ride it yourself, grab data shards, beat your time.<br>Headphones on.</p>
+      <a class="s-back" href="../">← Back to the 3D room</a>
+    </div>
+  </div>
+
+  <noscript><p style="color:#fff;padding:24px">This page is a 3D experience and needs JavaScript. <a href="../" style="color:#38e1ff">Go to the main portfolio</a>.</p></noscript>
+  <script type="module" src="play.js"></script>
+</body>
+</html>
+

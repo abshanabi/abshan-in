@@ -1,0 +1,22 @@
+{
+  "name": "Abshan K Portfolio",
+  "short_name": "Abshan K",
+  "description": "Portfolio of Abshan K - Game Developer & Web3 Engineer",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#EFE7DC",
+  "theme_color": "#EFE7DC",
+  "icons": [
+    {
+      "src": "/head/logo-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/head/logo-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
