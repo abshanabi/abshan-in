@@ -1,0 +1,1 @@
+var e=new Set,t=t=>(e.add(t),()=>{e.delete(t)}),n=t=>[...e].some(e=>e(t)===!0);export{n,t};

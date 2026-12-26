@@ -1,26 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <url>
-    <loc>https://abshan.in/</loc>
-    <lastmod>2026-12-16</lastmod>
-    <image:image><image:loc>https://abshan.in/abshan-k.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://abshan.in/about/</loc>
-    <lastmod>2026-12-16</lastmod>
-    <image:image><image:loc>https://abshan.in/abshan-k.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://abshan.in/play/</loc>
-    <lastmod>2026-11-27</lastmod>
-  </url>
-  <url>
-    <loc>https://abshan.in/photos/</loc>
-    <lastmod>2026-12-25</lastmod>
-    <image:image><image:loc>https://abshan.in/photos/abshan-k-guitar-portrait.jpg</image:loc></image:image>
-    <image:image><image:loc>https://abshan.in/photos/abshan-k-guitar-palms.jpg</image:loc></image:image>
-    <image:image><image:loc>https://abshan.in/photos/abshan-k-violin-portrait.jpg</image:loc></image:image>
-    <image:image><image:loc>https://abshan.in/photos/abshan-k-cane-chair.jpg</image:loc></image:image>
-  </url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url><loc>https://abshan.in/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://abshan.in/portfolio/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://abshan.in/about/</loc><lastmod>2026-12-26</lastmod><image:image><image:loc>https://abshan.in/abshan-k.jpg</image:loc></image:image></url>
+  <url><loc>https://abshan.in/chef-horecana/</loc><lastmod>2026-12-26</lastmod><image:image><image:loc>https://abshan.in/assets/film/kitchen.jpg</image:loc></image:image></url>
+  <url><loc>https://abshan.in/cybermound/</loc><lastmod>2026-12-26</lastmod><image:image><image:loc>https://abshan.in/assets/film/cybermound.jpg</image:loc></image:image></url>
+  <url><loc>https://abshan.in/projects/runner/</loc><lastmod>2026-12-26</lastmod><image:image><image:loc>https://abshan.in/assets/projects/runner-2.jpg</image:loc></image:image></url>
+  <url><loc>https://abshan.in/projects/puzzle-game/</loc><lastmod>2026-12-26</lastmod><image:image><image:loc>https://abshan.in/assets/projects/puzzle-2.jpg</image:loc></image:image></url>
+  <url><loc>https://abshan.in/projects/open-world/</loc><lastmod>2026-12-26</lastmod><image:image><image:loc>https://abshan.in/assets/projects/openworld-2.jpg</image:loc></image:image></url>
+  <url><loc>https://abshan.in/projects/cybermound-site/</loc><lastmod>2026-12-26</lastmod><image:image><image:loc>https://abshan.in/assets/projects/cybermound.jpg</image:loc></image:image></url>
+  <url><loc>https://abshan.in/projects/beyond-the-horizon/</loc><lastmod>2026-12-26</lastmod><image:image><image:loc>https://abshan.in/assets/film/kondotti.jpg</image:loc></image:image></url>
+  <url><loc>https://abshan.in/play/</loc></url>
+  <url><loc>https://abshan.in/photos/</loc><image:image><image:loc>https://abshan.in/photos/abshan-k-guitar-portrait.jpg</image:loc></image:image><image:image><image:loc>https://abshan.in/photos/abshan-k-guitar-palms.jpg</image:loc></image:image><image:image><image:loc>https://abshan.in/photos/abshan-k-violin-portrait.jpg</image:loc></image:image><image:image><image:loc>https://abshan.in/photos/abshan-k-cane-chair.jpg</image:loc></image:image></url>
 </urlset>
