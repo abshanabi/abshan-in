@@ -1,0 +1,1 @@
+var e={health:1,note:``};export{e as t};
