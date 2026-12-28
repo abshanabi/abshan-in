@@ -1,1 +1,0 @@
-import{n as e}from"./travel-6QyFaYxo.js";import{O as t}from"./country-BUXMyVgH.js";function n(n,r,i){let a=t.find(e=>e.id===n);return{id:`portal-hub`,x:r,z:i,r:2.7,label:`Return to the Horizon Hub`,use:()=>void e(`hub`,{x:a.x+Math.sin(a.yaw)*4.4,z:a.z+Math.cos(a.yaw)*4.4,yaw:a.yaw})}}export{n as t};
