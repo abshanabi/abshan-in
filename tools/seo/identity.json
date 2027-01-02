@@ -1,0 +1,139 @@
+{
+  "site": "https://abshan.in/",
+  "person": {
+    "name": "Abshan K",
+    "alternateName": [
+      "Abshan",
+      "abshanabi"
+    ],
+    "jobTitle": [
+      "Entrepreneur and technology founder",
+      "Co-founder, Chef HORECANA",
+      "Founder, CyberMound",
+      "Founder, I'm Traveller"
+    ],
+    "intro": "Abshan K, also known as Abshan, is an entrepreneur from Kerala, India: co-founder of Chef HORECANA, and founder of CyberMound and I’m Traveller.",
+    "tagline": "Building businesses and the technology behind them.",
+    "portraitAlt": "Abshan K, entrepreneur and technology founder, in sunglasses and a white polo shirt, sitting in a cane chair"
+  },
+  "website": {
+    "name": "Abshan K",
+    "alternateName": [
+      "Abshan",
+      "abshan.in"
+    ]
+  },
+  "shareImage": {
+    "url": "https://abshan.in/assets/branding/abshan-k-share.jpg",
+    "width": 1200,
+    "height": 630,
+    "alt": "Abshan K, entrepreneur and technology founder from Kerala, India"
+  },
+  "pages": {
+    "index.html": {
+      "title": "Abshan K – Entrepreneur & Technology Founder | Official Website",
+      "description": "Abshan K, also known as Abshan, is an entrepreneur and technology founder from Kerala, India. Explore his ventures, projects and journey on his official website.",
+      "share": true
+    },
+    "about/index.html": {
+      "title": "About Abshan K | Biography, Ventures and Career Timeline",
+      "description": "Who is Abshan K? The biography of the entrepreneur from Kondotti, Kerala: co-founder of Chef HORECANA, founder of CyberMound, his career timeline and official profiles.",
+      "share": true
+    },
+    "portfolio/index.html": {
+      "title": "Projects by Abshan K | Games, 3D Websites and Ventures",
+      "description": "Project index of Abshan K: a Unity endless runner, two Unreal Engine 5 games, a 3D studio website and a playable portfolio, with his role, tools and years for each."
+    },
+    "play/index.html": {
+      "title": "Neon Ride | A Playable Film by Abshan K",
+      "description": "Ride through a neon city as Abshan K's 3D avatar. Watch it as a 50-second film in six chapters, or take the handlebars, collect shards and beat your time."
+    },
+    "iamtraveller/index.html": {
+      "title": "I’m Traveller | Founded by Abshan K",
+      "description": "I’m Traveller is an AI travel planner founded and built by Abshan K on his own. Miko, its AI travel buddy, plans trips day by day. It is being prepared for launch.",
+      "share": true
+    }
+  },
+  "changed": {
+    "": "2027-01-02",
+    "about/": "2027-01-02",
+    "portfolio/": "2027-01-02",
+    "play/": "2027-01-02",
+    "photos/": "2027-01-02",
+    "iamtraveller/": "2027-01-02"
+  },
+  "footerLinks": [
+    [
+      "Home",
+      "/#about"
+    ],
+    [
+      "About",
+      "/about/"
+    ],
+    [
+      "Projects",
+      "/portfolio/"
+    ],
+    [
+      "Photos",
+      "/photos/"
+    ],
+    [
+      "Chef HORECANA",
+      "/chef-horecana/"
+    ],
+    [
+      "CyberMound",
+      "/cybermound/"
+    ],
+    [
+      "I’m Traveller",
+      "/iamtraveller/"
+    ],
+    [
+      "Play in 3D",
+      "/"
+    ]
+  ],
+  "timeline": [
+    [
+      "August 2021",
+      "Founded <a href=\"/cybermound/\">CyberMound</a>."
+    ],
+    [
+      "2022 to 2023",
+      "Made <a href=\"/projects/runner/\">Runner</a>, an endless runner in Unity3D, working alone."
+    ],
+    [
+      "2023 to 2024",
+      "Made <a href=\"/projects/puzzle-game/\">Puzzle Game</a> and <a href=\"/projects/open-world/\">Open World</a> in Unreal Engine 5."
+    ],
+    [
+      "2024",
+      "Turned CyberMound fully to in-house projects, after work with more than 40 clients."
+    ],
+    [
+      "March 2025",
+      "Began work on <a href=\"/chef-horecana/\">Chef HORECANA</a> with his brothers."
+    ],
+    [
+      "January 2026",
+      "Chef HORECANA officially started."
+    ],
+    [
+      "December 2026",
+      "Launched this website as a <a href=\"/projects/beyond-the-horizon/\">playable 3D portfolio</a>."
+    ],
+    [
+      "Now",
+      "Building <a href=\"/iamtraveller/\">I’m Traveller</a>, an AI travel planner, on his own."
+    ]
+  ],
+  "travel": {
+    "name": "I'm Traveller",
+    "url": "https://iamtraveller.io/",
+    "description": "An AI travel planner with Miko, an AI travel buddy.",
+    "status": "It is being prepared for launch."
+  }
+}
