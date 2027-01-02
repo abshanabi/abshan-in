@@ -1,6 +1,6 @@
 # Abshan K
 
-> An entrepreneur from Kondotti, Malappuram, Kerala; co-founder of Chef HORECANA and founder of CyberMound.
+> Abshan K, also known as Abshan, is an entrepreneur from Kerala, India, and the co-founder of Chef HORECANA and founder of CyberMound.
 
 Abshan K is an entrepreneur from Kondotti in Malappuram, Kerala. He is the co-founder of Chef HORECANA, a family business he started with his brothers, where he leads strategy, finance and technology. It supplies hotels, restaurants and caterers across Malappuram and Kozhikode.
 
@@ -10,9 +10,9 @@ He started out as a game developer and motion designer, building endless runners
 
 ## Pages
 
-- [Abshan K | Co-founder of Chef HORECANA, Founder of CyberMound](https://abshan.in/): Abshan K is an entrepreneur from Kerala, India: co-founder of Chef HORECANA and founder of CyberMound. Explore his work as a playable 3D adventure, or read the quick portfolio.
-- [Abshan K | Portfolio](https://abshan.in/portfolio/): The work of Abshan K as a page to read: Chef HORECANA, CyberMound, games, 3D websites, skills and contact.
-- [About Abshan K | Entrepreneur from Kondotti, Kerala](https://abshan.in/about/): Abshan K is an entrepreneur from Kondotti, Malappuram, Kerala: co-founder of Chef HORECANA and founder of CyberMound. Profile, background and answers to common questions.
+- [Abshan K – Entrepreneur & Technology Founder | Official Website](https://abshan.in/): Abshan K, also known as Abshan, is an entrepreneur and technology founder from Kerala, India. Explore his ventures, projects and journey on his official website.
+- [Projects by Abshan K | Games, 3D Websites and Ventures](https://abshan.in/portfolio/): Project index of Abshan K: a Unity endless runner, two Unreal Engine 5 games, a 3D studio website and a playable portfolio, with his role, tools and years for each.
+- [About Abshan K | Biography, Ventures and Career Timeline](https://abshan.in/about/): Who is Abshan K? The biography of the entrepreneur from Kondotti, Kerala: co-founder of Chef HORECANA, founder of CyberMound, his career timeline and official profiles.
 - [Chef HORECANA | Abshan K, Co-founder](https://abshan.in/chef-horecana/): Chef HORECANA is a family business supplying hotels, restaurants and caterers in Malappuram and Kozhikode with chicken cuts, ready-to-cook vegetables, kitchen-ready foods and commercial LPG.
 - [CyberMound | Founded by Abshan K](https://abshan.in/cybermound/): CyberMound is the in-house tech studio behind Abshan K’s ventures, founded in August 2021: games, 3D websites, motion design and e-commerce.
 - [Runner | A project by Abshan K](https://abshan.in/projects/runner/): Fast-paced endless runner with dynamic obstacles and enemy combat. Made with Unity3D, C#, Blender.
