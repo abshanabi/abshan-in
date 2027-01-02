@@ -1,6 +1,6 @@
 # Abshan K
 
-> Abshan K, also known as Abshan, is an entrepreneur from Kerala, India, and the co-founder of Chef HORECANA and founder of CyberMound.
+> Abshan K, also known as Abshan, is an entrepreneur from Kerala, India: co-founder of Chef HORECANA, and founder of CyberMound and I’m Traveller.
 
 Abshan K is an entrepreneur from Kondotti in Malappuram, Kerala. He is the co-founder of Chef HORECANA, a family business he started with his brothers, where he leads strategy, finance and technology. It supplies hotels, restaurants and caterers across Malappuram and Kozhikode.
 
@@ -15,6 +15,7 @@ He started out as a game developer and motion designer, building endless runners
 - [About Abshan K | Biography, Ventures and Career Timeline](https://abshan.in/about/): Who is Abshan K? The biography of the entrepreneur from Kondotti, Kerala: co-founder of Chef HORECANA, founder of CyberMound, his career timeline and official profiles.
 - [Chef HORECANA | Abshan K, Co-founder](https://abshan.in/chef-horecana/): Chef HORECANA is a family business supplying hotels, restaurants and caterers in Malappuram and Kozhikode with chicken cuts, ready-to-cook vegetables, kitchen-ready foods and commercial LPG.
 - [CyberMound | Founded by Abshan K](https://abshan.in/cybermound/): CyberMound is the in-house tech studio behind Abshan K’s ventures, founded in August 2021: games, 3D websites, motion design and e-commerce.
+- [I’m Traveller | Founded by Abshan K](https://abshan.in/iamtraveller/): I’m Traveller is an AI travel planner founded and built by Abshan K on his own. Miko, its AI travel buddy, plans trips day by day. It is being prepared for launch.
 - [Runner | A project by Abshan K](https://abshan.in/projects/runner/): Fast-paced endless runner with dynamic obstacles and enemy combat. Made with Unity3D, C#, Blender.
 - [Puzzle Game | A project by Abshan K](https://abshan.in/projects/puzzle-game/): An immersive puzzle-solving experience built in Unreal Engine 5. Made with Unreal Engine 5, C++, Blueprints.
 - [Open World | A project by Abshan K](https://abshan.in/projects/open-world/): A vast open-world adventure with dynamic, interactive environments. Made with Unreal Engine 5, Blueprints, Maya.
